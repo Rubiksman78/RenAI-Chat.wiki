@@ -3,9 +3,10 @@
 - Install `git` for your OS: https://git-scm.com/downloads
 - Go to the Github project: https://github.com/Rubiksman78/RenAI-Chat
 - Go to `Releases` and download:
-   - `RenAIChat-game-version.zip`
+   - `RenAIChat-version-pc.zip` if you are on Linux or Windows
+   - `RenAIChat-version-mac.zip` if you are on MacOS
    - `RenAIChat-version.zip` from the Drive link
-- Unzip `RenAIChat-game-version.zip` wherever you want
+- Unzip `RenAIChat-version-pc/mac.zip` wherever you want
 
 ## Setup the main script
 
@@ -29,7 +30,7 @@
 
 To update to versions, you'll just have to:
 - Double click `update.bat` if there is a new version announced, you won't need to download the zip again thanks to this
-- Download the latest `RenAIChat-game-version.zip` in `Releases.
+- Download the latest `RenAIChat-version-pc/mac.zip` in `Releases.
 
 # Common notes
 Your antivirus might block the execution of the bat files but it is a common issue. All the code is available here for transparency.
