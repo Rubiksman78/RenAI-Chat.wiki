@@ -23,7 +23,3 @@ As the model is open-sourced by Pygmalion AI, you can customize a lot of things 
 You can see the chat history in `chat_history.txt` which is directly load each time you launch the game to make the model remember your previous conversation.
 
 More information on their official rentry [here](https://rentry.org/pygmalion-ai#pygmalion-guide-and-faq).
-
-# How to add models in my folder?
-
-Please refer to this [part](https://github.com/Rubiksman78/RenAI-Chat/wiki/Installation-tutorial#how-to-add-chatbot-models) of the other page.
