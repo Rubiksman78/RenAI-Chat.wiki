@@ -31,7 +31,7 @@ To update to versions, you'll just have to:
 - Double click `update.bat` if there is a new version announced, you won't need to download the zip again thanks to this
 - Download the latest `RenAIChat-game-version.zip` in `Releases.
 
-# How to add new Pygmalion and other chatbot models now
+# How to add chatbot models
 
 - On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
 
