@@ -1,6 +1,6 @@
 # Hardware specifications and setup
 
-To use Pygmalion AI models running locally, be sure to have a GPU. There are several models with different sizes:
+To use AI models running locally, be sure to have a GPU. For example, for Pygmalion AI, there are several models with different sizes:
 - 350m and 1.3b can fit in little GPUs (< 4GB of VRAM)
 - 2.7b can fit with around 6-8GB VRAM
 - 6b need at least 10GB VRAM
@@ -13,7 +13,7 @@ Int8 quantization also need specific GPUs NVIDIA only: NVIDIA Turing (RTX 20xx; 
 
 # Parameters for inference
 
-As the model is open-sourced by Pygmalion AI, you can customize a lot of things for the generation. You can change multiple parameters for inference in `pygmalion/pygmalion_config.yml`:
+As the models on Huggingface are open-sourced, you can customize a lot of things for the generation. You can change multiple parameters for inference in `chatbot/chatbot_config.yml`:
 - `max_new_tokens`: amount of tokens generated without counting the user input (see a token like a word)
 - `temperature`: control the randomness of the model, lower values for more deterministic but more in character answers, bigger values for more "creativity" (between 0.5-1 is good)
 - `repetition_penalty`: penalize the model for repeting same sentences or words (1.0-1.3)
@@ -21,5 +21,3 @@ As the model is open-sourced by Pygmalion AI, you can customize a lot of things 
 - You can try to modify the other parameters but the previous one are the easiest to understand
 
 You can see the chat history in `chat_history.txt` which is directly load each time you launch the game to make the model remember your previous conversation.
-
-More information on their official rentry [here](https://rentry.org/pygmalion-ai#pygmalion-guide-and-faq).
