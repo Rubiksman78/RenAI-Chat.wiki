@@ -31,16 +31,5 @@ To update to versions, you'll just have to:
 - Double click `update.bat` if there is a new version announced, you won't need to download the zip again thanks to this
 - Download the latest `RenAIChat-game-version.zip` in `Releases.
 
-# How to add chatbot models
-
-- On Huggingface website go to the model page, for example `https://huggingface.co/PygmalionAI/pygmalion-2.7b`
-
-- Follow the instructions to download the model like this on your Command Prompt or Powershell opened wherever you want:
-```
-git lfs install
-git clone https://huggingface.co/PygmalionAI/pygmalion-2.7b
-```
-- Once the download is finished, put the folder created in `chatbot_models` in the RenAIChat folder. You will be able to choose it in your next login !
-
 # Common notes
 Your antivirus might block the execution of the bat files but it is a common issue. All the code is available here for transparency.
