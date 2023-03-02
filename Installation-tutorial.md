@@ -13,10 +13,10 @@
 - Unzip `RenAIChat-version.zip` at the location you want
 - Download the Tortoise TTS models on this [drive](https://drive.google.com/file/d/1yAoG1cl5gEwa1thcTi-Mwma5AIaWCQxN/view?usp=sharing) if you want to use it and put the two folders inside the zip in your folder `C:/Users/YourName/.cache/`
 - Double click `run.bat` to launch the `main.py` and begin to play
-- If you want to customize the voice, check the README
+- For customization things (voice,character json description,images), check the README
 
 # Explanation of the inputs:
-   - ***Game Path***: the absolute path of where you put RenAI Chat
+   - ***Game Path***: the absolute path of where you put RenAI Chat, for example (`C:/.../RenAIChat-1.0-pc`)
    - ***Launch Yourself***: `No` if you want RenAI Chat to open automatically, `Yes` if you prefer to launch it yourself after the message `Waiting for connection...` appears in terminal (don't need `game_path` in the latter)
    - ***Use TTS***: use speech generation with the chatbot
    - ***TTS model***: model used for voice cloning (YourTTS or Tortoise-TTS)
