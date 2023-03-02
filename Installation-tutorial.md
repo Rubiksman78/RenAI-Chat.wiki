@@ -16,7 +16,7 @@
 - For customization things (voice,character json description,images), check the README
 
 # Explanation of the inputs:
-   - ***Game Path***: the absolute path of where you put RenAI Chat, for example (`C:/.../RenAIChat-1.0-pc`)
+   - ***Game Path***: the absolute path of where you put RenAI Chat, for example (`C:/.../RenAIChat-1.0-pc`). Only for windows, for other OS prefer to launch it yourself.
    - ***Launch Yourself***: `No` if you want RenAI Chat to open automatically, `Yes` if you prefer to launch it yourself after the message `Waiting for connection...` appears in terminal (don't need `game_path` in the latter)
    - ***Use TTS***: use speech generation with the chatbot
    - ***TTS model***: model used for voice cloning (YourTTS or Tortoise-TTS)
